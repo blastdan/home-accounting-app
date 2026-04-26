@@ -1,0 +1,48 @@
+{
+  "name": "home-accounting-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "emulators": "firebase emulators:start --only auth,firestore",
+    "deploy": "npm run build && firebase deploy --only hosting"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.100.5",
+    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-virtual": "^3.13.5",
+    "date-fns": "^4.1.0",
+    "date-fns-tz": "^3.2.0",
+    "dinero.js": "^2.0.0",
+    "firebase": "^11.0.0",
+    "papaparse": "^5.5.3",
+    "react": "^19.1.0",
+    "react-day-picker": "^9.7.0",
+    "react-dom": "^19.1.0",
+    "react-hook-form": "^7.73.1",
+    "react-router": "^7.6.0",
+    "recharts": "^2.15.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@hookform/resolvers": "^5.0.1",
+    "@types/node": "^22.0.0",
+    "@types/papaparse": "^5.3.15",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "@vitest/coverage-v8": "^2.1.9",
+    "eslint": "^9.25.0",
+    "firebase-tools": "^14.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.0",
+    "vitest": "^2.1.9"
+  }
+}
